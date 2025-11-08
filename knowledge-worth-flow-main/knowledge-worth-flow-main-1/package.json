@@ -1,0 +1,30 @@
+{
+  "name": "knowledge-worth-flow",
+  "version": "1.0.0",
+  "description": "A learning platform that offers various courses across different domains and topics.",
+  "main": "src/index.tsx",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint ."
+  },
+  "keywords": [
+    "learning",
+    "courses",
+    "education"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "react": "^17.0.2",
+    "react-dom": "^17.0.2",
+    "next": "^11.1.0",
+    "tailwindcss": "^2.2.19"
+  },
+  "devDependencies": {
+    "typescript": "^4.4.4",
+    "eslint": "^7.32.0",
+    "eslint-config-next": "^11.1.0"
+  }
+}

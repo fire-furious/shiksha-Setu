@@ -1,0 +1,229 @@
+[
+  {
+    "id": "1",
+    "title": "Full Stack Web Development",
+    "description": "Master modern web development with React, Node.js, and databases. Build real-world applications from scratch.",
+    "domain": "Web Development",
+    "duration": "12 weeks",
+    "students": 5420,
+    "coins": 500,
+    "level": "Intermediate",
+    "topics": ["React", "Node.js", "MongoDB", "Express", "REST APIs"],
+    "videos": [
+      "https://www.youtube.com/watch?v=2MoSzSlAuNk",
+      "https://www.youtube.com/watch?v=4xduSsxa5Os",
+      "https://www.youtube.com/watch?v=4UZrsTqkcW4",
+      "https://www.youtube.com/watch?v=nu_pCVPKzTk"
+    ]
+  },
+  {
+    "id": "2",
+    "title": "Frontend Fundamentals",
+    "description": "Learn HTML, CSS, and JavaScript to create beautiful and interactive web interfaces.",
+    "domain": "Web Development",
+    "duration": "8 weeks",
+    "students": 8230,
+    "coins": 300,
+    "level": "Beginner",
+    "topics": ["HTML5", "CSS3", "JavaScript", "Responsive Design"],
+    "videos": [
+      "https://www.youtube.com/watch?v=HD13eq_Pmp8",
+      "https://www.youtube.com/watch?v=mU6anWqZJcc",
+      "https://www.youtube.com/watch?v=PkZNo7MFNFg"
+    ]
+  },
+  {
+    "id": "3",
+    "title": "Advanced React & Next.js",
+    "description": "Deep dive into React hooks, state management, and server-side rendering with Next.js.",
+    "domain": "Web Development",
+    "duration": "10 weeks",
+    "students": 3120,
+    "coins": 600,
+    "level": "Advanced",
+    "topics": ["React Hooks", "Next.js", "TypeScript", "State Management"],
+    "videos": [
+      "https://www.youtube.com/watch?v=m3x2GoBL0AU",
+      "https://www.youtube.com/watch?v=Sklc_fQBmcs",
+      "https://www.youtube.com/watch?v=E2E-2Wcs1N8",
+      "https://www.youtube.com/playlist?list=PLrnPJCHvNZuDG6BWjUFVxeWyYlve_SVJO"
+    ]
+  },
+  {
+    "id": "4",
+    "title": "React Native Mobile Apps",
+    "description": "Build cross-platform mobile applications using React Native. Create iOS and Android apps with one codebase.",
+    "domain": "Mobile Development",
+    "duration": "10 weeks",
+    "students": 4100,
+    "coins": 550,
+    "level": "Intermediate",
+    "topics": ["React Native", "Navigation", "State Management", "APIs"],
+    "videos": [
+      "https://www.youtube.com/watch?v=N64GtqouQXk",
+      "https://www.youtube.com/watch?v=Hf4MJH0jDb4",
+      "https://www.youtube.com/watch?v=0-S5a0eXPoc"
+    ]
+  },
+  {
+    "id": "5",
+    "title": "Flutter Development",
+    "description": "Learn Flutter and Dart to create beautiful, natively compiled mobile applications.",
+    "domain": "Mobile Development",
+    "duration": "9 weeks",
+    "students": 2890,
+    "coins": 500,
+    "level": "Intermediate",
+    "topics": ["Flutter", "Dart", "Widgets", "State Management"],
+    "videos": [
+      "https://www.youtube.com/watch?v=VPvVD8t02U8",
+      "https://www.youtube.com/watch?v=1gDhl4leEzA",
+      "https://www.youtube.com/watch?v=x0uinJvhNxI"
+    ]
+  },
+  {
+    "id": "6",
+    "title": "Python for Data Science",
+    "description": "Master Python, pandas, NumPy, and data visualization to analyze and visualize data effectively.",
+    "domain": "Data Science",
+    "duration": "11 weeks",
+    "students": 6750,
+    "coins": 450,
+    "level": "Beginner",
+    "topics": ["Python", "Pandas", "NumPy", "Matplotlib", "Seaborn"],
+    "videos": [
+      "https://www.youtube.com/watch?v=LHBE6Q9XlzI",
+      "https://www.youtube.com/watch?v=r-uOLxNrNk8",
+      "https://www.youtube.com/watch?v=vmEHCJofslg"
+    ]
+  },
+  {
+    "id": "7",
+    "title": "Machine Learning Fundamentals",
+    "description": "Introduction to machine learning algorithms, model training, and evaluation techniques.",
+    "domain": "Data Science",
+    "duration": "14 weeks",
+    "students": 5230,
+    "coins": 700,
+    "level": "Intermediate",
+    "topics": ["Scikit-learn", "TensorFlow", "Neural Networks", "Model Evaluation"],
+    "videos": [
+      "https://www.youtube.com/watch?v=GwIo3gDZCVQ",
+      "https://www.youtube.com/watch?v=i_LwzRVP7bg",
+      "https://www.youtube.com/watch?v=7eh4d6sabA0"
+    ]
+  },
+  {
+    "id": "8",
+    "title": "Deep Learning & AI",
+    "description": "Advanced deep learning techniques, neural networks, and AI model deployment.",
+    "domain": "Data Science",
+    "duration": "16 weeks",
+    "students": 2100,
+    "coins": 850,
+    "level": "Advanced",
+    "topics": ["Deep Learning", "TensorFlow", "PyTorch", "CNN", "RNN"],
+    "videos": [
+      "https://www.youtube.com/watch?v=aircAruvnKk",
+      "https://www.youtube.com/watch?v=tPYj3fFJGjk",
+      "https://www.youtube.com/watch?v=6M5VXKLf4D4"
+    ]
+  },
+  {
+    "id": "9",
+    "title": "Blockchain Fundamentals",
+    "description": "Understand blockchain technology, cryptocurrencies, and decentralized systems from the ground up.",
+    "domain": "Blockchain & Web3",
+    "duration": "8 weeks",
+    "students": 3890,
+    "coins": 400,
+    "level": "Beginner",
+    "topics": ["Blockchain Basics", "Cryptocurrency", "Smart Contracts", "Ethereum"],
+    "videos": [
+      "https://www.youtube.com/watch?v=SSo_EIwHSd4",
+      "https://www.youtube.com/watch?v=gyMwXuJrbJQ",
+      "https://www.youtube.com/watch?v=YJ9C0lns2PE"
+    ]
+  },
+  {
+    "id": "10",
+    "title": "Smart Contract Development",
+    "description": "Learn Solidity and build secure smart contracts for Ethereum and other EVM-compatible chains.",
+    "domain": "Blockchain & Web3",
+    "duration": "12 weeks",
+    "students": 2450,
+    "coins": 650,
+    "level": "Intermediate",
+    "topics": ["Solidity", "Smart Contracts", "DeFi", "Web3.js", "Truffle"],
+    "videos": [
+      "https://www.youtube.com/watch?v=umepbfKp5rI",
+      "https://www.youtube.com/watch?v=bNXJNeaYl8Q",
+      "https://www.youtube.com/watch?v=M576WGiDBdQ"
+    ]
+  },
+  {
+    "id": "11",
+    "title": "Web3 DApp Development",
+    "description": "Build decentralized applications (DApps) with React, Web3, and smart contract integration.",
+    "domain": "Blockchain & Web3",
+    "duration": "14 weeks",
+    "students": 1890,
+    "coins": 750,
+    "level": "Advanced",
+    "topics": ["DApps", "Web3.js", "Ethers.js", "IPFS", "MetaMask"],
+    "videos": [
+      "https://www.youtube.com/watch?v=Wn_Kb3MR_cU",
+      "https://www.youtube.com/watch?v=aVQJGr2J8io",
+      "https://www.youtube.com/watch?v=gyMwXuJrbJQ&t=18715s"
+    ]
+  },
+  {
+    "id": "12",
+    "title": "AWS Cloud Practitioner",
+    "description": "Master AWS services, cloud architecture, and deployment strategies for scalable applications.",
+    "domain": "Cloud & DevOps",
+    "duration": "10 weeks",
+    "students": 4560,
+    "coins": 550,
+    "level": "Intermediate",
+    "topics": ["AWS", "EC2", "S3", "Lambda", "Cloud Architecture"],
+    "videos": [
+      "https://www.youtube.com/watch?v=ulprqHHWlng",
+      "https://www.youtube.com/watch?v=Uu2LYl9t3h8",
+      "https://www.youtube.com/watch?v=Ia-UEYYR44s"
+    ]
+  },
+  {
+    "id": "13",
+    "title": "Docker & Kubernetes",
+    "description": "Learn containerization with Docker and orchestration with Kubernetes for modern deployments.",
+    "domain": "Cloud & DevOps",
+    "duration": "9 weeks",
+    "students": 3210,
+    "coins": 500,
+    "level": "Intermediate",
+    "topics": ["Docker", "Kubernetes", "Containerization", "CI/CD"],
+    "videos": [
+      "https://www.youtube.com/watch?v=3c-iBn73dDE",
+      "https://www.youtube.com/watch?v=X48VuDVv0do",
+      "https://www.youtube.com/watch?v=bhBSlnQcq2k"
+    ]
+  },
+  {
+    "id": "14",
+    "title": "Ethical Hacking & Penetration Testing",
+    "description": "Learn security testing, vulnerability assessment, and ethical hacking techniques.",
+    "domain": "Cybersecurity",
+    "duration": "13 weeks",
+    "students": 2780,
+    "coins": 600,
+    "level": "Intermediate",
+    "topics": ["Penetration Testing", "Kali Linux", "Security Tools", "Vulnerability Assessment"],
+    "videos": [
+      "https://www.youtube.com/watch?v=3Kq1MIfTWCE",
+      "https://www.youtube.com/watch?v=fNzpcB7ODxQ",
+      "https://www.youtube.com/watch?v=UVM3WXJrU3Q"
+    ]
+  }
+]
+
